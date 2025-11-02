@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             Title="Sobre"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#FF1C1C1C">
+
+             <ScrollView>
+                <Frame BackgroundColor="#FF242325" CornerRadius="20" Margin="20" Padding="10">
+                <VerticalStackLayout BackgroundColor="#FF242325"
+                    VerticalOptions="Center">
+                    <Label Text="Sobre o aplicativo"
+                        Margin="0,20,0,0"
+                        FontSize="40"
+                        TextColor="#FF7D69C8"
+                        FontFamily="Yrsa"
+                        FontAttributes="Bold">
+                        </Label>
+                        <VerticalStackLayout>
+                            <Label Text="Aplicativo MauiAppHotel, para realização de calcúlos de diárias hoteleiras"
+                        FontSize="20"
+                        TextColor="#FFCFCBDE"
+                        FontFamily="Yrsa"
+                        FontAttributes="Italic"
+                        Margin="0,20,0,0"
+                                ></Label>
+                            <Label Text="Desenvolvido por Tiago A. Silva, modificações por Yasmin Augusto"
+                        FontSize="20"
+                        TextColor="#FFCFCBDE"
+                        FontFamily="Yrsa"
+                        FontAttributes="Italic"
+                                ></Label>
+                            <Label Text="2025"
+                        FontSize="20"
+                        TextColor="#FFCFCBDE"
+                        FontFamily="Yrsa"
+                        FontAttributes="Italic"
+                                ></Label>
+                            
+                        </VerticalStackLayout>
+                        <Button Text="Voltar"
+                            Clicked="OnVoltarClicked"
+                            VerticalOptions="End"
+                            Margin="20,50,20,30"
+                        ></Button>
+                </VerticalStackLayout></Frame>
+             </ScrollView>
+             </ContentPage>
